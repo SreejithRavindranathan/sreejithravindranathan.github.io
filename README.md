@@ -1,0 +1,1 @@
+Website preview: open index.html in a browser. The Professional Profile has been rewritten to be more concise and include AI. The separate experience card was removed. Original photo and all other sections remain unchanged. Upload the files to the root of your GitHub Pages repository to publish.
