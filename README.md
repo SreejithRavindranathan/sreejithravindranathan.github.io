@@ -1,0 +1,1 @@
+Updated portfolio: removed Technology leadership / Practical innovation heading. Retained the existing original office photo and compact AI cards. Preview index.html locally, then upload files to GitHub Pages.
